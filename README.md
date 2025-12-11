@@ -1,1 +1,1 @@
-Frontend enthusiast & problem-solving geek | Turning ideas into responsive web apps with HTML, CSS, JS & React | Forever learning, building & coding 💻✨"
+"Code, create, repeat 🔄 | Frontend developer passionate about solving problems and making user-friendly web experiences"
